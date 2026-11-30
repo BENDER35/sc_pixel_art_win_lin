@@ -1,0 +1,5 @@
+# SHA256 de los artefactos de la release v1.0.0
+# SHA256 of the v1.0.0 release assets
+#------------------------------------------------------------
+86ab7b0921ac1eefe28f664f7e2d163118681ed961a6db789c72d4bc0b747709  sc_pixel_art_win_lin_v1.0.0.zip
+9c9ccc99717e2599c66b56198c3739d5f30473d6488f6c23d6983bd77ef3697f  install_pixel_art.ps1
